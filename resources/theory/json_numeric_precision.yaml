@@ -1,0 +1,20 @@
+{
+  "name": "BestJSON: JSON large numbers and numeric precision",
+  "description": "Explains why large JSON integers and precise decimals can change during JavaScript parsing, and when to preserve numeric tokens or quote identifiers.",
+  "url": "https://bestjson.com/learn/json-large-numbers",
+  "type": [
+    "Article"
+  ],
+  "teaches": [
+    "general"
+  ],
+  "pricing": {
+    "model": "Free"
+  },
+  "pros": [
+    "Shows concrete numeric precision examples and distinctions between formatting and structural conversion."
+  ],
+  "cons": [
+    "Focused on JSON numeric precision; not a complete JSON or programming course."
+  ]
+}
